@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Feature Card UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>DARK FEATURE CARD<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+<div class="cards">
+<section class="demo">
+<h2>BASIC FEATURE CARD</h2>
+<article class="basic-card">
+  <div class="basic-top">
+    <svg class="bolt" viewBox="0 0 48 58" aria-hidden="true"><path d="M27 2 4 31h17l-4 25 27-34H26z"/></svg>
+    <span class="number">01</span>
+  </div>
+  <div class="basic-copy">
+    <h3>Fast<br>Performance</h3>
+    <p>Build faster experiences with smooth performance and efficient interactions.</p>
+  </div>
+</article>
+</section>
+<section class="demo">
+<h2>PREMIUM FEATURE CARD</h2>
+<article class="premium-card" tabindex="0" aria-label="Premium feature: Faster Experience">
+  <svg class="premium-liquid" viewBox="0 0 500 500" preserveAspectRatio="none" aria-hidden="true">
+    <path class="liquid-shadow" d="M278 0H500V330C445 266 409 233 351 224C295 214 280 175 294 115C305 65 298 24 278 0Z"/>
+    <path class="liquid-shape" d="M300 0H500V315C445 254 412 223 355 215C299 207 284 164 302 106C315 62 316 23 300 0Z"/>
+  </svg>
+  <div class="premium-orbit orbit-one"></div><div class="premium-orbit orbit-two"></div>
+  <div class="premium-top">
+    <div class="premium-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><path d="M28 8c-8 1-16 7-19 16l-2 7 10-2C26 26 32 18 33 10l-5-2Z"/><path d="m20 28-1 9 7-8M28 8l8-3 4 4-3 8M10 34l-4 8 8-4M13 17l-5-1m16 21 1 5"/></svg>
+    </div>
+    <span class="premium-number">01</span>
+  </div>
+  <div class="premium-content">
+    <span class="eyebrow">PERFORMANCE</span>
+    <h3>Faster<br>Experience</h3>
+    <span class="accent-line"></span>
+    <p>Optimized interactions designed for speed, fluidity and a seamless user experience.</p>
+  </div>
+  <div class="card-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</article>
+</section>
+</div>
+<p class="interaction-hint">Hover or focus the premium card to see the liquid shape expand.</p>
+<section class="code-grid" aria-label="Readable source code from video">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;section class="version premium-version"&gt;
+  &lt;div class="premium-card"&gt;
+    &lt;svg class="premium-liquid" viewBox="0 0 500 500"
+      preserveAspectRatio="none"&gt;&lt;/svg&gt;
+    &lt;div class="premium-number"&gt;01&lt;/div&gt;
+    &lt;div class="premium-icon"&gt;&lt;/div&gt;
+    &lt;div class="premium-content"&gt;
+      &lt;div class="premium-label"&gt;PERFORMANCE&lt;/div&gt;
+      &lt;h3&gt;Faster &lt;br /&gt;Experience&lt;/h3&gt;
+      &lt;div class="premium-line"&gt;&lt;/div&gt;
+      &lt;p&gt;Optimized interactions designed...&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="premium-orbit"&gt;
+      &lt;i&gt;&lt;/i&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-card</em> {
+  background: linear-gradient(145deg,
+    #1b1a21 0%, #15151d 55%, #101014 100%);
+  border: 1px solid #292934;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, .38);
+  transition: all 0.5s ease;
+}
+<em>.premium-liquid</em> {
+  transition: transform 1.15s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: scale(1.4);
+}
+<em>.premium-icon</em> {
+  background: linear-gradient(145deg, #f2a65f, #d95f20);
+  box-shadow: 0 15px 30px rgba(224, 138, 62, 0.28);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}</code></pre></div>
+<div class="code-window js-code"><div class="window-head"><i></i><i></i><i></i><b>Interaction</b></div><pre><code>const premiumCard = document.querySelector(".premium-card");
+premiumCard.addEventListener("pointerenter", () =&gt; {
+  premiumCard.classList.add("is-active");
+});
+premiumCard.addEventListener("pointerleave", () =&gt; {
+  premiumCard.classList.remove("is-active");
+});</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
